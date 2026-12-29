@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="S. Muskan — Aspiring Data Analyst portfolio.">
+<title>S. Muskan | Data Analyst Portfolio</title>
+<style>
+:root{--bg:#101010;--panel:#191919;--panel2:#211e18;--gold:#d6b66b;--gold2:#a88943;--text:#f4f0e7;--muted:#aaa49a;--line:rgba(214,182,107,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.logo{font-family:Georgia,serif;font-size:1.55rem;letter-spacing:2px;color:var(--gold);font-weight:bold}.navlinks{display:flex;gap:27px;color:#d2cdc3;font-size:.9rem}.navlinks a:hover{color:var(--gold)}
+.hero{min-height:590px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:50px;padding:80px 0}.eyebrow{color:var(--gold);letter-spacing:3px;text-transform:uppercase;font-size:.76rem;font-weight:700}.hero h1{font:clamp(3rem,7vw,5.7rem)/1.04 Georgia,serif;margin:18px 0 12px;letter-spacing:-2px}.hero h1 span{color:var(--gold)}.role{font-size:1.25rem;color:#d4c49d;margin:0 0 18px}.intro{max-width:600px;color:var(--muted);font-size:1.04rem}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{padding:12px 20px;border:1px solid var(--gold2);border-radius:3px;color:var(--gold);font-weight:650;font-size:.9rem}.btn.primary{background:var(--gold);color:#17140e}.btn:hover{transform:translateY(-2px);transition:.2s}.monogram{width:min(290px,75vw);aspect-ratio:1;border:1px solid var(--gold2);border-radius:50%;display:grid;place-items:center;margin:auto;position:relative;background:radial-gradient(circle,#292319 0,#171614 65%);box-shadow:0 0 70px rgba(214,182,107,.08)}.monogram:before{content:"";position:absolute;inset:13px;border:1px solid var(--line);border-radius:50%}.monogram span{font:6rem Georgia,serif;color:var(--gold);letter-spacing:-8px}.monogram small{position:absolute;bottom:55px;color:var(--muted);letter-spacing:4px;font-size:.65rem}
+section{padding:76px 0;border-top:1px solid rgba(255,255,255,.07)}.section-kicker{color:var(--gold);font-size:.72rem;letter-spacing:3px;font-weight:700}.section-title{font:clamp(2rem,4vw,3rem) Georgia,serif;margin:8px 0 28px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.about-copy{color:var(--muted);max-width:650px}.info{display:grid;grid-template-columns:1fr 1fr;gap:12px}.info div,.skill,.project-card,.edu-card{background:var(--panel);border:1px solid rgba(214,182,107,.14);padding:18px;border-radius:5px}.info strong{display:block;color:var(--gold);font-size:.72rem;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px}.info span{color:#e7e1d5;font-size:.9rem;overflow-wrap:anywhere}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{min-height:100px;display:flex;align-items:center;gap:14px}.skill b{color:var(--gold);font:1.2rem Georgia,serif}.skill span{font-weight:600}
+.edu-card{max-width:720px;border-left:3px solid var(--gold)}.edu-card h3{margin:0 0 5px;font:1.4rem Georgia,serif}.edu-card p{margin:4px 0;color:var(--muted)}
+.project-card{max-width:720px;color:var(--muted)}.project-card strong{color:var(--gold);display:block;margin-bottom:6px}
+.socials{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.socials a{border:1px solid var(--line);padding:10px 15px;color:var(--gold);border-radius:3px;font-size:.9rem}.socials a:hover{background:var(--panel2)}
+footer{padding:26px 0;text-align:center;color:#817b70;font-size:.8rem;border-top:1px solid var(--line)}
+@media(max-width:720px){.navlinks{gap:12px;font-size:.78rem}.hero{grid-template-columns:1fr;text-align:center;padding:65px 0}.intro{margin:auto}.actions,.socials{justify-content:center}.monogram{width:220px}.monogram span{font-size:4.5rem}.about-grid{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.info{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.navlinks a:nth-child(2){display:none}.skills{grid-template-columns:1fr}.info{grid-template-columns:1fr}.hero h1{font-size:3.25rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="logo" href="#home">MUSKAN.</a>
+  <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</nav>
+<main>
+<section class="hero" id="home" style="border:0">
+  <div>
+    <div class="eyebrow">Aspiring Data Analyst · Portfolio</div>
+    <h1>Hello, I'm<br><span>S. Muskan.</span></h1>
+    <p class="role">Curious mind. Data-driven future.</p>
+    <p class="intro">I’m building my foundation in data analytics and learning how to turn raw information into meaningful insights. I’m eager to grow, explore real-world problems and develop practical analytical skills.</p>
+    <div class="actions"><a class="btn primary" href="#about">Explore Portfolio</a><a class="btn" href="#contact">Get in Touch</a></div>
+  </div>
+  <div class="monogram" aria-label="SM monogram"><span>SM</span><small>DATA · INSIGHTS</small></div>
+</section>
+
+<section id="about">
+  <div class="section-kicker">01 / ABOUT</div><h2 class="section-title">A little about me.</h2>
+  <div class="about-grid">
+    <p class="about-copy">I am a B.Tech student at Sai Rajeswari Institute of Technology, Proddatur, with an interest in data analytics. I am currently learning tools and concepts used to explore, understand and communicate data. As a fresher, I’m focused on strengthening my technical foundation, practising consistently and preparing for opportunities where I can keep learning and contribute.</p>
+    <div class="info">
+      <div><strong>Education</strong><span>B.Tech</span></div>
+      <div><strong>Location</strong><span>Proddatur, Andhra Pradesh</span></div>
+      <div><strong>Current focus</strong><span>Data Analytics</span></div>
+      <div><strong>Career stage</strong><span>Fresher</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-kicker">02 / TOOLKIT</div><h2 class="section-title">Technical skills.</h2>
+  <div class="skills">
+    <div class="skill"><b>01</b><span>Microsoft Excel</span></div>
+    <div class="skill"><b>02</b><span>SQL</span></div>
+    <div class="skill"><b>03</b><span>Python</span></div>
+    <div class="skill"><b>04</b><span>Power BI</span></div>
+    <div class="skill"><b>05</b><span>Tableau</span></div>
+    <div class="skill"><b>06</b><span>Statistics</span></div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="section-kicker">03 / EDUCATION</div><h2 class="section-title">Academic background.</h2>
+  <div class="edu-card"><h3>Bachelor of Technology (B.Tech)</h3><p>Sai Rajeswari Institute of Technology</p><p>Proddatur, Andhra Pradesh</p></div>
+</section>
+
+<section id="projects">
+  <div class="section-kicker">04 / PROJECTS</div><h2 class="section-title">Projects in progress.</h2>
+  <div class="project-card"><strong>My project journey is just beginning.</strong>I’m currently building my data analytics skills. This section will be updated as I complete practical projects and create work that demonstrates my learning.</div>
+</section>
+
+<section id="contact">
+  <div class="section-kicker">05 / CONTACT</div><h2 class="section-title">Let’s connect.</h2>
+  <p class="about-copy">I’m open to learning opportunities, collaborations and conversations about data analytics.</p>
+  <div class="info" style="max-width:650px">
+    <div><strong>Email</strong><span><a href="mailto:muskansyed168@gmail.com">muskansyed168@gmail.com</a></span></div>
+    <div><strong>Phone</strong><span><a href="tel:+919949674601">+91 99496 74601</a></span></div>
+    <div><strong>Location</strong><span>Proddatur, Andhra Pradesh</span></div>
+  </div>
+  <div class="socials">
+    <a href="https://www.linkedin.com/in/syed-muskan-971574327/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="https://github.com/muskansyed168" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+</section>
+</main>
+<footer>© 2026 S. Muskan · Designed with purpose.</footer>
+</div>
+</body>
+</html>
